@@ -4,3 +4,4 @@ rule all:
 rule create_file:
     output: "results/final.txt"
     shell: "echo Homework completed successfully! > results/final.txt"
+# Added for homework assignment
